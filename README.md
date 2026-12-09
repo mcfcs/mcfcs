@@ -1,7 +1,7 @@
 # Hi, I'm Gio 😆 1
 
 ## Current Interests
-- Immortal Days, Golden Kamuy, Automation
+- Immortal Days, Golden Kamuy, Deadlock, Automation
 
 ## Tech Stack
 
